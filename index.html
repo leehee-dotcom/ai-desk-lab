@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>데스크 AI 랩 — 책상 위를 바꾸는 작은 AI 기기들</title>
+  <meta name="description" content="데스크 AI 랩은 책상 위 AI 가젯과 데스크테리어를 한눈에 비교하는 한국어 큐레이션 블로그입니다. AI 녹음기 2종, 데스크 로봇 3종, 데스크테리어 1종을 한국어 지원·구독료·가격으로 정리했습니다.">
+  <meta name="theme-color" content="#f3f2ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="데스크 AI 랩">
+  <meta property="og:title" content="데스크 AI 랩 — 책상 위를 바꾸는 작은 AI 기기들">
+  <meta property="og:description" content="책상 위를 바꾸는 작은 AI 기기들 · 솔직 비교와 구매 링크. AI 녹음기·데스크 로봇·데스크테리어 6종을 한눈에 비교하세요.">
+  <meta property="og:url" content="https://leehee-dotcom.github.io/ai-desk-lab/">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://leehee-dotcom.github.io/ai-desk-lab/">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#products">제품 목록으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <img class="brand-mark" src="assets/img/logo.svg" width="64" height="64" alt="">
+        <p class="eyebrow">DESK AI LAB</p>
+        <h1>데스크 AI 랩</h1>
+        <p class="tagline">책상 위를 바꾸는 작은 AI 기기들 · 솔직 비교와 구매 링크</p>
+      </div>
+      <p class="disclosure" id="disclosure">이 페이지의 구매 링크는 향후 제휴 링크로 연결될 수 있으며, 구매 시 소정의 수수료를 받을 수 있습니다. 가격은 변동될 수 있어 판매 페이지에서 최종 확인해 주세요.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="제품 필터와 정렬">
+      <div class="chips-row">
+        <div class="chips" id="categoryChips" role="group" aria-label="카테고리 필터"></div>
+        <label class="switch" for="noSubToggle">
+          <input type="checkbox" id="noSubToggle">
+          <span class="switch-track" aria-hidden="true"></span>
+          <span class="switch-label">구독료 없음만 보기</span>
+        </label>
+      </div>
+      <div class="tools-row">
+        <label class="search" for="searchInput">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <span class="sr-only">제품 검색</span>
+          <input type="search" id="searchInput" placeholder="검색 (예: 녹음기, 로봇, 스피커)" autocomplete="off" spellcheck="false">
+        </label>
+        <label class="sort" for="sortSelect">
+          <span class="sr-only">정렬</span>
+          <select id="sortSelect">
+            <option value="recommended">추천순</option>
+            <option value="price">가격 낮은순</option>
+            <option value="korean">한국어 지원 우선</option>
+          </select>
+          <svg class="sort-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9l6 6 6-6"></path>
+          </svg>
+        </label>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+    </section>
+
+    <section id="products" class="grid" aria-label="큐레이션 제품"></section>
+
+    <div class="empty" id="emptyState" hidden>
+      <p>조건에 맞는 제품이 없어요.</p>
+      <button type="button" class="btn btn-ghost" id="resetFilters">필터 초기화</button>
+    </div>
+    <noscript>
+      <p class="noscript">이 페이지의 제품 카드를 보려면 브라우저에서 JavaScript를 켜 주세요.</p>
+    </noscript>
+
+    <section class="compare" aria-labelledby="compareTitle">
+      <div class="section-head">
+        <h2 id="compareTitle">한눈에 비교표</h2>
+        <p>카테고리 · 한국어 지원 · 구독료 · 참고가 · 추천 대상을 한 표에 정리했어요. 표는 옆으로 밀어서 볼 수 있습니다.</p>
+      </div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="제품 6종 비교표 (가로 스크롤)">
+        <table class="compare-table">
+          <caption class="sr-only">데스크 AI 랩 수록 제품 6종 비교</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="col-name">제품</th>
+              <th scope="col">카테고리</th>
+              <th scope="col">한국어 지원</th>
+              <th scope="col">구독료</th>
+              <th scope="col">참고가</th>
+              <th scope="col">이런 분께 추천</th>
+            </tr>
+          </thead>
+          <tbody id="compareTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="about" aria-labelledby="aboutTitle">
+      <h2 id="aboutTitle">이 사이트에 대하여</h2>
+      <p>데스크 AI 랩은 책상 위 AI 기기와 데스크테리어를 사기 전에 비교해 보는 한국어 큐레이션 블로그입니다. 직접 써 보고 쓴 후기가 아니라, 2026년 12월 기준 제조사 공식몰과 국내 판매처의 공개 정보를 정리한 것입니다.</p>
+      <p>가격과 사양은 할인·환율·펌웨어 업데이트에 따라 달라질 수 있으니 구매 전 판매 페이지에서 최종 확인해 주세요. 카드에 쓰인 제품 이미지는 모두 이 사이트에서 직접 만든 일러스트입니다.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 데스크 AI 랩 · 가격·사양 기준일 <span id="updatedDate">2026-12-24</span></p>
+      <p class="footer-links">
+        <a id="repoLink" href="https://github.com/leehee-dotcom/ai-desk-lab" target="_blank" rel="noopener">소스 보기 (GitHub)</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>

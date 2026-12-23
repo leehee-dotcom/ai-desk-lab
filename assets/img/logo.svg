@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="데스크 AI 랩">
+  <rect width="128" height="128" rx="32" fill="#1e2530"/>
+  <rect x="28" y="34" width="72" height="52" rx="14" fill="none" stroke="#f4f1ea" stroke-width="6"/>
+  <rect x="46" y="52" width="10" height="14" rx="3" fill="#f4f1ea"/>
+  <rect x="72" y="52" width="10" height="14" rx="3" fill="#f4f1ea"/>
+  <path d="M64 88v12M44 104h40" stroke="#f4f1ea" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <circle cx="100" cy="30" r="9" fill="#7be0a8"/>
+</svg>
