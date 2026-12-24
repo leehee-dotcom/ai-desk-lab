@@ -434,19 +434,31 @@ h1 {
 
 .thumb-wrap {
   position: relative;
-  background: #e9e7e0;
-}
-
-@media (prefers-color-scheme: dark) {
-  .thumb-wrap {
-    background: #23231f;
-  }
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
 }
 
 .thumb {
   width: 100%;
   aspect-ratio: 16 / 10;
-  object-fit: cover;
+  object-fit: contain;
+  background: #ffffff;
+}
+
+.thumb-credit {
+  margin: 0;
+  padding: 7px 14px 0;
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--sub);
+  text-align: right;
+  word-break: keep-all;
+}
+
+.thumb-credit a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-color: var(--line-strong);
 }
 
 .badge {
@@ -898,9 +910,16 @@ h1 {
   flex-direction: column;
   align-items: center;
   gap: 4px;
-  text-align: center;
-  font-size: 12.5px;
+}
+
+.footer-credit {
+  margin: 0 0 4px;
+  max-width: 760px;
+  font-size: 12px;
+  line-height: 1.55;
   color: var(--sub);
+  text-align: center;
+  word-break: keep-all;
 }
 
 .footer-inner p {

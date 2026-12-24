@@ -170,13 +170,24 @@
       esc(p.image) +
       '" alt="' +
       esc(p.imageAlt) +
-      '" width="640" height="400" loading="eager" decoding="async">' +
+      '" width="1600" height="1000" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
       '<span class="badge"><span class="badge-dot cat-' +
       esc(p.category) +
       '"></span>' +
       esc(p.categoryLabel) +
       "</span>" +
       "</div>" +
+      (p.imageSource
+        ? '<p class="thumb-credit">이미지 출처: ' +
+          (p.imageSourceUrl
+            ? '<a href="' +
+              esc(p.imageSourceUrl) +
+              '" target="_blank" rel="noopener nofollow">' +
+              esc(p.imageSource) +
+              "</a>"
+            : esc(p.imageSource)) +
+          "</p>"
+        : "") +
       '<div class="card-body">' +
       '<div class="card-head">' +
       '<h3 class="card-title">' +

@@ -23,7 +23,16 @@
 
 가격·사양은 제조사 공식몰과 국내 판매처의 공개 정보를 정리한 **참고가**입니다.
 직접 사용해 본 후기가 아니며, 가격은 할인·환율에 따라 달라질 수 있습니다.
-제품 이미지는 모두 이 저장소에서 직접 그린 SVG 일러스트입니다.
+제품 사진은 각 제조사 공식 스토어·브랜드 페이지에서 제공하는 실제 제품 이미지를 내려받아 16:10으로 정리해 저장소에 포함했습니다(핫링크 아님). 출처는 카드 하단과 사이트 푸터에 표기합니다.
+
+| 제품 | 이미지 출처 |
+| --- | --- |
+| Plaud Note Pro | Plaud 공식 스토어 (global.plaud.ai) |
+| Anker 사운드코어 워크 | 앤커코리아 공식몰 (ankerkorea.co.kr) |
+| 에일릭 (Eilik) | 에너자이즈랩 코리아 공식몰 (kr.energizelab.com) |
+| EMO | LivingAI 공식 스토어 (living.ai) |
+| LOOI | LOOI 공식 스토어 (looirobot.com) |
+| Divoom Ditoo Pro | Divoom 공식 스토어 (divoom.com) |
 
 ---
 
@@ -40,12 +49,12 @@ ai-desk-lab/
     ├── js/app.js              # 카드 렌더링·필터·정렬·검색·비교표 그리기
     └── img/
         ├── logo.svg
-        ├── product-plaud.svg
-        ├── product-soundcore.svg
-        ├── product-eilik.svg
-        ├── product-emo.svg
-        ├── product-looi.svg
-        └── product-divoom.svg
+        ├── product-plaud.jpg
+        ├── product-soundcore.jpg
+        ├── product-eilik.jpg
+        ├── product-emo.jpg
+        ├── product-looi.jpg
+        └── product-divoom.jpg
 ```
 
 ---
@@ -70,6 +79,8 @@ python3 -m http.server 8000
 | 필드 | 설명 |
 | --- | --- |
 | `name` / `nameEn` | 한국어 이름 / 영문 이름 |
+| `image`, `imageAlt` | 카드 이미지 경로 / 대체 텍스트 |
+| `imageSource`, `imageSourceUrl` | 이미지 출처 표기 / 출처 링크 |
 | `category` | `recorder`(AI 녹음기) · `robot`(데스크 로봇) · `decor`(데스크테리어) |
 | `summary`, `tags` | 카드에 보이는 소개 문장과 특징 태그 |
 | `korean`, `koreanRank` | 한국어 지원 표시 문구 / 정렬용 순위(1=좋음) |
@@ -114,7 +125,7 @@ aliUrl: "https://s.click.aliexpress.com/e/_xxxxxxxx",
 ### 새 제품 추가하기
 
 `products` 배열 끝에 기존 항목을 복사해 하나 더 넣고, `id`·이미지 경로·문구·링크를 바꾸면 카드와 비교표에 자동으로 추가됩니다.
-제품 일러스트는 `assets/img/`에 640×400(16:10) SVG로 넣으면 카드에 맞게 잘립니다.
+제품 사진은 `assets/img/`에 1600×1000(16:10) JPG로 넣으면 카드에 맞게 표시됩니다. `imageSource`·`imageSourceUrl` 필드에 이미지 출처를 적으면 카드 하단에 출처 표기가 붙습니다.
 
 ---
 
